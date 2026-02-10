@@ -1,0 +1,2030 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>The Murder of Dan Markel –– Timeline (Clean)</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=IBM+Plex+Mono:wght@400;600&display=swap');
+
+:root {
+  --cream: #faf8f5;
+  --ink: #1a1a1a;
+  --charcoal: #2d2d2d;
+  --gray: #666;
+  --light-gray: #e5e5e5;
+  --red: #c1272d;
+  --blue: #0066cc;
+  --green: #2a7f62;
+  --orange: #d87a16;
+  --purple: #7d4cdb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--ink);
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: rgba(250, 248, 245, 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 2px solid var(--ink);
+  padding: 24px 0;
+  z-index: 1000;
+}
+
+.wrap {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.row {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--ink);
+  letter-spacing: -0.5px;
+}
+
+input[type="text"] {
+  flex: 1;
+  min-width: 260px;
+  padding: 12px 18px;
+  border: 2px solid var(--ink);
+  background: var(--cream);
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: var(--blue);
+}
+
+input[type="text"]::placeholder {
+  color: var(--gray);
+}
+
+.chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 2px solid var(--ink);
+  background: var(--cream);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.chip:hover {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.chip input[type="checkbox"] {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+}
+
+.btn {
+  padding: 12px 24px;
+  background: var(--ink);
+  border: 2px solid var(--ink);
+  color: var(--cream);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  font-family: 'IBM Plex Mono', monospace;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  background: var(--cream);
+  color: var(--ink);
+}
+
+.legend {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  padding: 8px 16px;
+  border: 2px solid currentColor;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: transparent;
+}
+
+.pill:hover {
+  background: currentColor;
+  color: var(--cream);
+}
+
+.pill.active {
+  background: currentColor;
+  color: var(--cream);
+}
+
+.pill.red { color: var(--red); border-color: var(--red); }
+.pill.legal { color: var(--green); border-color: var(--green); }
+.pill.invest { color: var(--blue); border-color: var(--blue); }
+.pill.court { color: var(--orange); border-color: var(--orange); }
+.pill.media { color: var(--purple); border-color: var(--purple); }
+
+.timeline {
+  max-width: 1100px;
+  margin: 80px auto 120px;
+  padding: 0 40px 0 200px;
+  position: relative;
+}
+
+.line {
+  position: absolute;
+  left: 140px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--ink);
+}
+
+.year {
+  font-family: 'Playfair Display', serif;
+  font-size: 5rem;
+  font-weight: 900;
+  color: var(--ink);
+  margin: 80px 0 50px -80px;
+  letter-spacing: -3px;
+  line-height: 0.9;
+  position: relative;
+}
+
+.year::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -12px;
+  width: 80px;
+  height: 4px;
+  background: var(--red);
+}
+
+.moment {
+  display: flex;
+  gap: 50px;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+.dot {
+  position: absolute;
+  left: -78px;
+  top: 12px;
+  width: 16px;
+  height: 16px;
+  background: var(--cream);
+  border: 4px solid var(--ink);
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.card {
+  flex: 1;
+  background: var(--cream);
+  border: 2px solid var(--ink);
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  left: -2px;
+  top: -2px;
+  bottom: -2px;
+  width: 8px;
+  background: var(--blue);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.card:hover {
+  transform: translateX(6px);
+  box-shadow: -8px 8px 0 var(--ink);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 28px 32px;
+  border-bottom: 2px solid var(--light-gray);
+}
+
+.card.open .card-header {
+  border-bottom-color: var(--ink);
+}
+
+.card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.3px;
+}
+
+.expand-btn {
+  padding: 6px 12px;
+  background: transparent;
+  border: 2px solid var(--ink);
+  color: var(--ink);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+
+.expand-btn:hover {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.meta {
+  padding: 0 32px 24px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+  color: var(--gray);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.meta .pill {
+  padding: 4px 10px;
+  font-size: 0.65rem;
+  background: currentColor;
+  color: var(--cream);
+  border: none;
+}
+
+.details {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.4s;
+  padding: 0 32px;
+}
+
+.card.open .details {
+  max-height: 3000px;
+  opacity: 1;
+  padding: 24px 32px 32px;
+}
+
+.details > div:first-child {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--charcoal);
+  margin-bottom: 24px;
+}
+
+.badgelist {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.badge {
+  padding: 6px 12px;
+  background: transparent;
+  border: 1px solid var(--light-gray);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--gray);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.srcs {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-top: 20px;
+  border-top: 2px solid var(--light-gray);
+}
+
+.srcs a {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.trial-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: var(--ink);
+  color: var(--cream);
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 2px solid var(--ink);
+  transition: all 0.2s;
+}
+
+.trial-link:hover {
+  background: var(--cream);
+  color: var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.empty {
+  text-align: center;
+  padding: 120px 40px;
+  color: var(--gray);
+}
+
+.empty strong {
+  display: block;
+  font-size: 1.6rem;
+  margin-bottom: 16px;
+  color: var(--ink);
+}
+
+@media (max-width: 768px) {
+  .timeline {
+    padding: 0 24px 0 80px;
+  }
+  
+  .line {
+    left: 40px;
+  }
+  
+  .year {
+    font-size: 3rem;
+    margin-left: -40px;
+  }
+  
+  .dot {
+    left: -48px;
+  }
+  
+  .card {
+    border-width: 2px;
+  }
+  
+  .card:hover {
+    box-shadow: -4px 4px 0 var(--ink);
+  }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="row" style="justify-content:space-between">
+      <div class="brand">The Murder of Dan Markel: Case Timeline</div>
+      <div class="legend">
+        <span class="pill red">Crime day</span>
+        <span class="pill invest">Investigation</span>
+        <span class="pill legal">Filings/Arrests</span>
+        <span class="pill court">Trials</span>
+        <span class="pill media">Evidence/Media</span>
+      </div>
+    </div>
+    <div class="row controls" style="margin-top:8px">
+      <input id="q" type="text" placeholder="Search text, e.g., 'Donna text', 'Prius', 'bump'…"/>
+      <label class="chip"><input id="textsOnly" type="checkbox"/> Texts only</label>
+      <label class="chip"><input id="commOnly" type="checkbox"/> Texts+Calls</label>
+      <button class="btn" id="clearBtn" type="button">Clear filters</button>
+    </div>
+  </div>
+</header>
+
+<script id="events-data" type="application/json">[
+  {
+    "date": "2006-02-26",
+    "title": "Dan Markel and Wendi Adelson Marry",
+    "text": "Dan Markel, a law professor, married Wendi Adelson. They had two sons together, born in 2009 and 2010.",
+    "cat": "media",
+    "type": "life",
+    "tags": [
+      "Dan Markel",
+      "Wendi Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2012-09-05",
+    "title": "Wendi Adelson Files for Divorce",
+    "text": "After six years of marriage, Wendi Adelson initiated divorce proceedings against Dan Markel.",
+    "cat": "legal",
+    "type": "filing",
+    "tags": [
+      "Wendi Adelson",
+      "Dan Markel",
+      "Family Court"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2012-09-10",
+    "title": "Wendi Leaves Marital Home",
+    "text": "While Dan Markel was away on a trip, Wendi Adelson moved out, taking their children and furniture. She left the divorce papers for Dan to find on their bed upon his return.",
+    "cat": "legal",
+    "type": "domestic",
+    "tags": [
+      "Wendi Adelson",
+      "Dan Markel"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2013-05-03",
+    "title": "Donna: 'The most important part of your divorce is relocation'",
+    "text": "In a strategy email about Dan's filings, Donna tells Wendi relocation is 'NON NEGOTIABLE,' calls Dan a 'religious zealot,' and refers to him as a 'bastard,' urging an aggressive posture with counsel. Strategy advice includes not enabling Dan's conference travel and, if needed, offering plane tickets to facilitate visitation as a bargaining chip.",
+    "cat": "media",
+    "type": "email",
+    "tags": [
+      "Donna Adelson",
+      "Wendi Adelson",
+      "Dan Markel"
+    ],
+    "src": [
+      {
+        "label": "Donna 5/03/2013 email (uploaded PDF)",
+        "href": "#"
+      }
+    ]
+  },
+  {
+    "date": "2013-06-17",
+    "title": "Wendi Files for Relocation",
+    "text": "Wendi Adelson's attorney formally filed a request with the court to allow her to relocate with her two children to South Florida, away from Dan Markel in Tallahassee.",
+    "cat": "legal",
+    "type": "filing",
+    "tags": [
+      "Wendi Adelson",
+      "Family Court"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2013-06-20",
+    "title": "Relocation Request Denied",
+    "text": "The judge overseeing the divorce case denied Wendi Adelson's request to relocate with the children to South Florida, ruling they must remain in Tallahassee.",
+    "cat": "legal",
+    "type": "order",
+    "tags": [
+      "Wendi Adelson",
+      "Family Court"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2013-06-25",
+    "title": "Donna Adelson's 'Plan of Action' Email",
+    "text": "Following the judge's denial of the relocation request, Donna Adelson sent another email to her family with the subject line 'Plan of action,' suggesting they needed a new strategy. Donna urges Wendi to 'take control,' identifies Dan's weak points as 'money, religion, control,' and outlines tactics to pressure him before the hearing. Donna urges a rapid 'Christianity' plan (Sunday school, baptism) to appeal to Judge Hobbs: 'People find Jesus… Sounds good to me! Obviously it will sound good to Judge Hobbs.' Donna sketches options on Jewish holidays and says to 'cancel their upcoming baptism' unless Dan shares dates — otherwise keep them in church as leverage. Donna frames the religion push as an 'act' to 'put a scare into this jackass' and 'infuriate him,' emphasizing it's about leverage for mediation.",
+    "cat": "media",
+    "type": "email",
+    "tags": [
+      "Donna Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2013-06-27",
+    "title": "Donna Adelson's $1M Offer Email",
+    "text": "Donna Adelson sent an email proposing a coordinated offer of up to $1,000,000 (split among herself, Charlie, and Harvey) to obtain relocation, and—using a wartime disguise analogy—says she 'could care less' if the boys were dressed in 'Hitler Youth' uniforms as an act to provoke Dan. Donna rails that religion is 'brainwashing' and warns the boys will become 'two little Orthodox young men' under Dan's influence ('shul, shul, shul'). Donna lays out a negotiation script — 'pretend' to want assets (house, car, Catholic school) to 'take something from him' and trade it back in mediation.",
+    "cat": "media",
+    "type": "email",
+    "tags": [
+      "Donna Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2013-07-31",
+    "title": "Divorce is Finalized",
+    "text": "Although the divorce between Dan Markel and Wendi Adelson was officially finalized, numerous contentious legal disputes between them continued.",
+    "cat": "legal",
+    "type": "order",
+    "tags": [
+      "Dan Markel",
+      "Wendi Adelson",
+      "Family Court"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2013-08-15",
+    "title": "Charlie Adelson Allegedly Researched Hitmen",
+    "text": "According to testimony from Wendi's ex-boyfriend, Jeffrey Lacasse, Wendi told him that her brother, Charlie Adelson, had explored hiring a hitman during the summer of 2013.",
+    "cat": "invest",
+    "type": "statement",
+    "tags": [
+      "Charlie Adelson",
+      "Wendi Adelson",
+      "Jeffrey Lacasse"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2013-10-13",
+    "title": "Donna's 'Blood Pressure' Text to Charlie",
+    "text": "Donna Adelson texted her son Charlie: 'Horrible day for your sister. Dad had to walk outside to lower his blood pressure.' This message was sent during a period of high conflict in the divorce.",
+    "cat": "media",
+    "type": "text",
+    "tags": [
+      "Donna Adelson",
+      "Charlie Adelson",
+      "Harvey Adelson",
+      "Wendi Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-02-14",
+    "title": "Dan Files Financial Motion",
+    "text": "Dan Markel filed a motion asking the court to enforce financial agreements from the divorce. He alleged Wendi Adelson had provided misleading financial disclosures, including a discrepancy of $240,000.",
+    "cat": "legal",
+    "type": "motion",
+    "tags": [
+      "Dan Markel",
+      "Wendi Adelson",
+      "Family Court"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-02-18",
+    "title": "Donna Adelson's 'Aggravate Him' Email",
+    "text": "In an email to her family, Donna tells Wendi to have counsel depose Dan ('Elvis') on retirement accounts, to 'aggravate him,' and to push tactics including parenting-coordinator testimony and possible psychological testing concerns.",
+    "cat": "media",
+    "type": "email",
+    "tags": [
+      "Donna Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-03-04",
+    "title": "Donna's Text About a Private Call",
+    "text": "Donna texted Charlie that she would call him privately from a bathroom where she could have some 'limited alone time,' indicating a desire for a secret conversation.",
+    "cat": "media",
+    "type": "text",
+    "tags": [
+      "Donna Adelson",
+      "Charlie Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-03-11",
+    "title": "Dinner with Wendi and Katie Magbanua",
+    "text": "Wendi Adelson had dinner with Katherine 'Katie' Magbanua (Charlie Adelson's girlfriend and the alleged conduit to the hitmen). Charlie Adelson and Wendi's boyfriend at the time, Jeff Lacasse, were also present.",
+    "cat": "media",
+    "type": "meeting",
+    "tags": [
+      "Wendi Adelson",
+      "Katherine Magbanua",
+      "Charlie Adelson",
+      "Jeffrey Lacasse"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-03-26",
+    "title": "Dan's Motion to Limit Donna's Visits",
+    "text": "After learning that Donna Adelson was allegedly bad-mouthing him to his children, Dan Markel filed a legal motion to prevent her from visiting her grandchildren without supervision.",
+    "cat": "legal",
+    "type": "motion",
+    "tags": [
+      "Dan Markel",
+      "Donna Adelson",
+      "Family Court"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-05-15",
+    "title": "Hearing Set on Donna's Visits",
+    "text": "A court hearing was scheduled to address Dan Markel's motion that sought to restrict Donna Adelson's unsupervised contact with his children.",
+    "cat": "legal",
+    "type": "hearing",
+    "tags": [
+      "Dan Markel",
+      "Donna Adelson",
+      "Family Court"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-06-04",
+    "title": "First Murder Attempt",
+    "text": "Hired killers Sigfredo Garcia and Luis Rivera traveled from Miami to Tallahassee with the plan to murder Dan Markel. The attempt was unsuccessful.",
+    "cat": "invest",
+    "type": "travel",
+    "tags": [
+      "Sigfredo Garcia",
+      "Luis Rivera"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-06-04",
+    "title": "Wendi Cancels Trip",
+    "text": "On the same day the hitmen were in Tallahassee for their first attempt, Wendi Adelson unexpectedly cancelled a planned trip to California with her boyfriend, Jeff Lacasse.",
+    "cat": "media",
+    "type": "schedule",
+    "tags": [
+      "Wendi Adelson",
+      "Jeffrey Lacasse"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-06-04",
+    "title": "Wendi Described as a 'Nervous Wreck'",
+    "text": "Jeff Lacasse later testified that on the night she cancelled their trip, Wendi was 'a nervous wreck,' appearing highly anxious.",
+    "cat": "media",
+    "type": "statement",
+    "tags": [
+      "Wendi Adelson",
+      "Jeffrey Lacasse"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-06-08",
+    "title": "Text About 'Dad's B-Day Present'",
+    "text": "Charlie Adelson texted his mother, Donna, that he was 'still working on dad's bday present.' Donna replied, 'I know you'll come thru.' Prosecutors allege this was code for the murder plot.",
+    "cat": "media",
+    "type": "text",
+    "tags": [
+      "Charlie Adelson",
+      "Donna Adelson",
+      "Harvey Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-06-11",
+    "title": "Wendi's TV is Broken",
+    "text": "Jeff Lacasse testified that during this week, Wendi's TV was broken and appeared as if it had been struck by an object, suggesting a possible outburst of anger or frustration.",
+    "cat": "media",
+    "type": "evidence",
+    "tags": [
+      "Wendi Adelson",
+      "Jeffrey Lacasse"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-06-15",
+    "title": "Photo of Wendi and Katie on the Beach",
+    "text": "A photograph shows Wendi Adelson on the beach with Katherine Magbanua, linking them socially before the murder.",
+    "cat": "media",
+    "type": "photo",
+    "tags": [
+      "Wendi Adelson",
+      "Katherine Magbanua"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-01",
+    "title": "Hitman Inadvertently Contacts Harvey Adelson",
+    "text": "While trying to leave an angry voicemail for Charlie Adelson, hitman Sigfredo Garcia accidentally contacted the cell phone of Harvey Adelson (Charlie and Wendi's father).",
+    "cat": "invest",
+    "type": "call",
+    "tags": [
+      "Sigfredo Garcia",
+      "Harvey Adelson",
+      "Charlie Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-05",
+    "title": "Harvey Adelson's 70th Birthday",
+    "text": "During Charlie's trial, when Wendi was asked about her father's 70th birthday, she claimed she couldn't remember any significant details, including what gifts he received.",
+    "cat": "court",
+    "type": "family",
+    "tags": [
+      "Harvey Adelson",
+      "Wendi Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-06",
+    "title": "Wendi Texts Dan About His Schedule",
+    "text": "While her cell phone was located at or near her parents' home in South Florida, Wendi texted Dan to ask if he would be in Tallahassee during the week of July 14-18.",
+    "cat": "media",
+    "type": "text",
+    "tags": [
+      "Wendi Adelson",
+      "Dan Markel"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-11",
+    "title": "Donna Schedules TV Repair for Wendi",
+    "text": "Donna Adelson scheduled a TV repair appointment for Wendi. Prosecutors suggest this was to fix the TV that Wendi allegedly broke in frustration, and to establish an alibi.",
+    "cat": "invest",
+    "type": "service",
+    "tags": [
+      "Donna Adelson",
+      "Wendi Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-14",
+    "title": "Wendi Acts Distant During Date",
+    "text": "Jeff Lacasse noted that after showing initial excitement for a yoga date, Wendi acted distant and uninterested that evening, just days before the murder.",
+    "cat": "media",
+    "type": "meeting",
+    "tags": [
+      "Wendi Adelson",
+      "Jeffrey Lacasse"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-15",
+    "title": "Hitmen Rent Toyota Prius",
+    "text": "The hitmen rented a light green Toyota Prius, which would later be identified as the getaway vehicle. The car was rented in Luis Rivera's name until July 21, three days after the murder.",
+    "cat": "invest",
+    "type": "vehicle",
+    "tags": [
+      "Luis Rivera",
+      "Sigfredo Garcia"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-16",
+    "title": "Hitmen Depart for Tallahassee (Second Attempt)",
+    "text": "Sigfredo Garcia and Luis Rivera left South Florida for Tallahassee to carry out the second, and ultimately successful, murder attempt.",
+    "cat": "invest",
+    "type": "travel",
+    "tags": [
+      "Sigfredo Garcia",
+      "Luis Rivera"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-17",
+    "title": "Hitmen Arrive in Tallahassee",
+    "text": "The hitmen arrived in Tallahassee the day before the murder, preparing to surveil and kill Dan Markel. Cell records place Garcia and Rivera arriving in Tallahassee just after midnight; a witness rents them a room at a motel on N. Monroe St.",
+    "cat": "invest",
+    "type": "travel",
+    "tags": [
+      "Sigfredo Garcia",
+      "Luis Rivera"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-18",
+    "title": "Morning Phone Call: Donna to Wendi",
+    "text": "At 8:09 AM on the morning of the murder, phone records show a 35-second call from Donna Adelson to Wendi Adelson.",
+    "cat": "invest",
+    "type": "call",
+    "tags": [
+      "Donna Adelson",
+      "Wendi Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "id": "2014-07-18_0913_gym-entry",
+    "date": "2014-07-18",
+    "time": "09:13",
+    "title": "Dan arrives at Premier Health & Fitness",
+    "summary": "Surveillance shows Markel inside Premier around 9:13 a.m.; no suspects seen entering.",
+    "location": "Premier Health & Fitness, Tallahassee",
+    "actors": [
+      "Dan Markel"
+    ],
+    "tags": [
+      "gym",
+      "surveillance"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_0916_prius-circles",
+    "date": "2014-07-18",
+    "time": "09:16",
+    "title": "Green Prius circles gym parking lot",
+    "summary": "The Prius repeatedly drives through the lot while Dan is inside.",
+    "location": "Premier Health & Fitness parking lot",
+    "actors": [
+      "Suspected Prius (LR/SG)"
+    ],
+    "tags": [
+      "surveillance",
+      "vehicle"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_0919_wa-calls-ca",
+    "date": "2014-07-18",
+    "time": "09:19",
+    "title": "Wendi calls Charlie",
+    "summary": "Phone records reflect Wendi Adelson calling Charlie Adelson; later an ~18-minute return call.",
+    "location": "Phone records",
+    "actors": [
+      "Wendi Adelson",
+      "Charlie Adelson"
+    ],
+    "tags": [
+      "telephony"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_0936_0958_garcia-pings",
+    "date": "2014-07-18",
+    "time": "09:36–09:58",
+    "title": "Garcia handset pings near Premier",
+    "summary": "Cell records show Garcia's phone hitting a sector consistent with the Premier area.",
+    "location": "Near Premier Health & Fitness",
+    "actors": [
+      "Sigfredo Garcia"
+    ],
+    "tags": [
+      "cell-site",
+      "surveillance"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_0957_ca-calls-km",
+    "date": "2014-07-18",
+    "time": "09:57",
+    "title": "Charlie calls Katherine Magbanua",
+    "summary": "Phone records show Charlie Adelson placing a call to Katherine Magbanua at 9:57 a.m.",
+    "location": "Phone records",
+    "actors": [
+      "Charlie Adelson",
+      "Katherine Magbanua"
+    ],
+    "tags": [
+      "telephony"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_0958_km-calls-ca",
+    "date": "2014-07-18",
+    "time": "~09:58",
+    "title": "Magbanua calls Charlie back",
+    "summary": "Katherine Magbanua returns Charlie Adelson's call within minutes of his 9:57 call (exact timestamp not specified in transcript).",
+    "location": "Phone records",
+    "actors": [
+      "Katherine Magbanua",
+      "Charlie Adelson"
+    ],
+    "tags": [
+      "telephony"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_1009_ca-calls-wa",
+    "date": "2014-07-18",
+    "time": "10:09",
+    "title": "Charlie attempts to call Wendi",
+    "summary": "At 10:09 a.m., phone records reflect Charlie Adelson attempting to call Wendi Adelson.",
+    "location": "Phone records",
+    "actors": [
+      "Charlie Adelson",
+      "Wendi Adelson"
+    ],
+    "tags": [
+      "telephony"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_1033_gym-exit",
+    "date": "2014-07-18",
+    "time": "10:33",
+    "title": "Dan leaves the gym",
+    "summary": "Surveillance shows Markel exiting Premier.",
+    "location": "Premier Health & Fitness",
+    "actors": [
+      "Dan Markel"
+    ],
+    "tags": [
+      "gym",
+      "surveillance"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_1034_walks-to-car",
+    "date": "2014-07-18",
+    "time": "10:34",
+    "title": "Dan walks to his car",
+    "summary": "Cameras capture Markel heading to his vehicle.",
+    "location": "Premier parking lot",
+    "actors": [
+      "Dan Markel"
+    ],
+    "tags": [
+      "surveillance"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_1038_prius-follows",
+    "date": "2014-07-18",
+    "time": "10:38",
+    "title": "Dan departs; Prius follows",
+    "summary": "Markel backs out and leaves; the Prius exits the lot behind him via Village Square Blvd.",
+    "location": "Premier parking lot → Village Square Blvd",
+    "actors": [
+      "Dan Markel",
+      "Suspected Prius (LR/SG)"
+    ],
+    "tags": [
+      "vehicle-following",
+      "surveillance"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_1044_bus-footage",
+    "date": "2014-07-18",
+    "time": "10:44",
+    "title": "Bus cam: Dan on Thomasville Rd; Prius behind",
+    "summary": "Transit camera shows Markel's car southbound on Thomasville with the Prius trailing.",
+    "location": "Thomasville Rd at Capital Circle flyover area",
+    "actors": [
+      "Dan Markel",
+      "Suspected Prius (LR/SG)"
+    ],
+    "tags": [
+      "bus-cam",
+      "surveillance"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_1046_1047_bus-footage-continues",
+    "date": "2014-07-18",
+    "time": "10:46–10:47",
+    "title": "Bus cams continue to capture both cars",
+    "summary": "Additional frames show both vehicles still southbound near I-10/ER entrance.",
+    "location": "Thomasville Rd (near I-10 / ER entrance)",
+    "actors": [
+      "Dan Markel",
+      "Suspected Prius (LR/SG)"
+    ],
+    "tags": [
+      "bus-cam",
+      "surveillance"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_1048_call-to-schlazer",
+    "date": "2014-07-18",
+    "time": "10:48",
+    "title": "Dan calls Stewart Schlazer",
+    "summary": "Phone call initiated at ~10:48 a.m.; lasts about 11 minutes 39 seconds.",
+    "location": "Phone records",
+    "actors": [
+      "Dan Markel",
+      "Stewart Schlazer"
+    ],
+    "tags": [
+      "telephony"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_1051_prius-turns-betton",
+    "date": "2014-07-18",
+    "time": "10:51",
+    "title": "Bus cam: Prius turns left onto Betton Rd",
+    "summary": "Green Prius seen queued to turn left toward Betton Rd—route toward Markel's Trescott address.",
+    "location": "Thomasville Rd at Betton Rd",
+    "actors": [
+      "Suspected Prius (LR/SG)"
+    ],
+    "tags": [
+      "bus-cam",
+      "routing"
+    ],
+    "sources": []
+  },
+  {
+    "id": "2014-07-18_1052_1053_shooting",
+    "date": "2014-07-18",
+    "time": "10:52–10:53",
+    "title": "Dan notes an unfamiliar person in his driveway during call",
+    "summary": "While speaking with Schlazer, Dan notes an unfamiliar person in his driveway; moments later, the shooting occurs.",
+    "location": "Trescott Dr, Tallahassee (driveway)",
+    "actors": [
+      "Dan Markel"
+    ],
+    "tags": [
+      "shooting",
+      "driveway",
+      "witness-call"
+    ],
+    "sources": []
+  },
+  {
+    "date": "2014-07-18",
+    "title": "Dan Markel is Murdered",
+    "text": "At 10:55 AM, after returning home from the gym, Dan Markel was shot twice in the head in his garage. Luis Rivera blocked his car with the Prius while Sigfredo Garcia committed the shooting.",
+    "cat": "red",
+    "type": "incident",
+    "tags": [
+      "Dan Markel",
+      "Sigfredo Garcia",
+      "Luis Rivera"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-18",
+    "title": "Neighbor Calls 911",
+    "text": "At 11:02 AM, a neighbor discovered Dan Markel gravely wounded in his car and immediately called 911 for help.",
+    "cat": "red",
+    "type": "call",
+    "tags": [
+      "Dan Markel"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-18",
+    "title": "Wendi Drives Past Murder Scene",
+    "text": "Around 12:31 PM, Wendi Adelson took an unusual and longer route to a liquor store, which coincidentally led her directly past the police activity at Dan Markel's house.",
+    "cat": "invest",
+    "type": "travel",
+    "tags": [
+      "Wendi Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-18",
+    "title": "Wendi Gives Police Interview",
+    "text": "Wendi Adelson was interviewed by police for the first and only time regarding her ex-husband's murder.",
+    "cat": "invest",
+    "type": "interview",
+    "tags": [
+      "Wendi Adelson",
+      "Police"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-18",
+    "title": "Donna Texts Charlie: 'Outside Your House'",
+    "text": "At 8:59 PM on the night of the murder, Donna Adelson texted her son Charlie, 'Outside your house,' indicating she and Harvey were there to meet him.",
+    "cat": "media",
+    "type": "text",
+    "tags": [
+      "Donna Adelson",
+      "Charlie Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-18",
+    "title": "Katie Arrives at Charlie's House",
+    "text": "Katherine Magbanua later told investigators that when she arrived at Charlie Adelson's house that night, he was frantic and armed. He allegedly told her his parents had just left after dropping off money that his mom had washed.",
+    "cat": "invest",
+    "type": "meeting",
+    "tags": [
+      "Katherine Magbanua",
+      "Charlie Adelson",
+      "Donna Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-19",
+    "title": "Donna & Harvey Drive to Orlando",
+    "text": "After spending about an hour and a half at Charlie's house, cell phone data shows Donna and Harvey Adelson were in Orlando at 1:25 AM.",
+    "cat": "invest",
+    "type": "travel",
+    "tags": [
+      "Donna Adelson",
+      "Harvey Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-19",
+    "title": "Katie Distributes Payments",
+    "text": "After staying the night at Charlie's, Katie Magbanua left in the morning. She stated that the payment money, washed and stapled into $1,000 stacks, had been placed in her car's trunk for her to distribute.",
+    "cat": "invest",
+    "type": "payment",
+    "tags": [
+      "Katherine Magbanua",
+      "Charlie Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-20",
+    "title": "Dan Markel's Memorial Service",
+    "text": "A memorial service was held at Congregation Shomei Torah to honor and remember Dan Markel. At Dan's memorial, Donna and Harvey tell TPD they'll arrange an interview before returning south; the next day Wendi's attorney says she already left town.",
+    "cat": "media",
+    "type": "memorial",
+    "tags": [
+      "Dan Markel"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-07-22",
+    "title": "Wendi and Children Move to South Florida",
+    "text": "Just four days after the murder, Wendi Adelson, her parents, and her two children moved from Tallahassee to South Florida, achieving the relocation the court had previously denied.",
+    "cat": "media",
+    "type": "travel",
+    "tags": [
+      "Wendi Adelson",
+      "Donna Adelson",
+      "Harvey Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-08-18",
+    "title": "Katie Magbanua Makes Large Cash Deposits",
+    "text": "In the weeks following the murder, Katherine Magbanua deposited over $13,000 in cash into her bank accounts, mostly through ATMs in small increments. This amount far exceeded her known income.",
+    "cat": "invest",
+    "type": "financial",
+    "tags": [
+      "Katherine Magbanua"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2014-09-01",
+    "title": "Adelson Institute Paychecks Begin",
+    "text": "Handwritten paychecks to Magbanua from the Adelson Institute begin in September 2014 (~$407.58 biweekly, signed by Donna); records show they continued at least through January 2016 (affidavit does not specify the exact start day).",
+    "cat": "invest",
+    "type": "financial",
+    "tags": [
+      "Katherine Magbanua",
+      "Donna Adelson",
+      "Adelson Institute"
+    ],
+    "src": [
+      {
+        "label": "PC Affidavit (Charlie) p.13",
+        "href": "https://gray-arc-content.s3.amazonaws.com/WCTV/PC%20Charlie%20Adelson%20Redacted.pdf"
+      }
+    ]
+  },
+  {
+    "date": "2014-09-01",
+    "title": "Wendi Changes Children's Last Name (in practice)",
+    "text": "At the beginning of the new school year, Wendi Adelson began using her maiden name, 'Adelson,' as the last name for her two sons, instead of their legal name, 'Markel.'",
+    "cat": "media",
+    "type": "name change",
+    "tags": [
+      "Wendi Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2015-07-06",
+    "title": "Children's Names Legally Changed",
+    "text": "Wendi Adelson officially and legally changed her sons' last name from Markel to Adelson.",
+    "cat": "legal",
+    "type": "order",
+    "tags": [
+      "Wendi Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-01-23",
+    "title": "Katie Magbanua Receives Lexus",
+    "text": "A 2001 Lexus that was registered to Harvey Adelson and previously driven by Charlie Adelson had its title officially transferred to Katherine Magbanua.",
+    "cat": "invest",
+    "type": "vehicle",
+    "tags": [
+      "Katherine Magbanua",
+      "Harvey Adelson",
+      "Charlie Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-04-19",
+    "title": "The 'Bump': FBI Agent Contacts Donna",
+    "text": "An undercover FBI agent, posing as a gangster, approached Donna Adelson outside her condo. He handed her an article about the murder with '$5,000' and a phone number written on it, implying a demand for blackmail money.",
+    "cat": "invest",
+    "type": "undercover",
+    "tags": [
+      "Donna Adelson",
+      "FBI"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-04-20",
+    "title": "Charlie Meets with Donna After 'The Bump'",
+    "text": "After Donna was approached by the undercover agent, she and Charlie discussed the event on the phone and then met in person to talk about it away from potential surveillance.",
+    "cat": "invest",
+    "type": "meeting",
+    "tags": [
+      "Charlie Adelson",
+      "Donna Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-04-20",
+    "title": "The 'Dolce Vita' Recording",
+    "text": "Law enforcement secretly recorded a conversation between Charlie Adelson and Katherine Magbanua at the Dolce Vita restaurant where they discussed the undercover agent's blackmail attempt.",
+    "cat": "invest",
+    "type": "recording",
+    "tags": [
+      "Charlie Adelson",
+      "Katherine Magbanua"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-04-21",
+    "title": "The Matsuri Meeting",
+    "text": "During a secretly recorded conversation, Harvey Adelson was heard saying, 'I was surprised they didn't come to me,' in reference to the blackmail attempt.",
+    "cat": "invest",
+    "type": "recording",
+    "tags": [
+      "Harvey Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-04-22",
+    "title": "Charlie Discusses Father's Knowledge",
+    "text": "In another recording, Charlie asks, 'Did dad tell you what I spoke to him about?', further implicating his father, Harvey, in conversations about the murder plot.",
+    "cat": "invest",
+    "type": "recording",
+    "tags": [
+      "Charlie Adelson",
+      "Harvey Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-04-25",
+    "title": "Investigators Mail Follow-up Letter",
+    "text": "As part of the undercover operation, investigators mailed a follow-up letter to Donna and Harvey Adelson to increase the pressure from the perceived blackmailer.",
+    "cat": "invest",
+    "type": "undercover",
+    "tags": [
+      "Donna Adelson",
+      "Harvey Adelson",
+      "FBI"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-04-28",
+    "title": "Charlie Calls Undercover FBI Agent",
+    "text": "Using the phone number provided during the 'bump,' Charlie Adelson called the undercover FBI agent and had a brief, recorded conversation.",
+    "cat": "invest",
+    "type": "call",
+    "tags": [
+      "Charlie Adelson",
+      "FBI"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-05-04",
+    "title": "Undercover Agent Texts Donna",
+    "text": "The undercover agent sent a text message directly to Donna Adelson's cell phone in the early morning hours, continuing the blackmail pressure.",
+    "cat": "invest",
+    "type": "text",
+    "tags": [
+      "Donna Adelson",
+      "FBI"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-05-05",
+    "title": "Adelsons Meet at Pool to Discuss Text",
+    "text": "Charlie, Donna, and Harvey Adelson met at the pool area of the Icon condo building to discuss the text message from the undercover agent. They chose a secluded area, preventing investigators from recording their conversation.",
+    "cat": "invest",
+    "type": "meeting",
+    "tags": [
+      "Charlie Adelson",
+      "Donna Adelson",
+      "Harvey Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-05-06",
+    "title": "Donna Calls Undercover FBI Agent",
+    "text": "Following the series of undercover contacts, Donna Adelson herself called the undercover agent's number to discuss the situation.",
+    "cat": "invest",
+    "type": "call",
+    "tags": [
+      "Donna Adelson",
+      "FBI"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-05-25",
+    "title": "Sigfredo Garcia Arrested",
+    "text": "Sigfredo Garcia, the man identified as the shooter, was arrested for his role in the murder of Dan Markel.",
+    "cat": "legal",
+    "type": "arrest",
+    "tags": [
+      "Sigfredo Garcia"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-06-02",
+    "title": "Police Implicate Adelson Family",
+    "text": "Law enforcement announced that members of the Adelson family were implicated in the murder-for-hire scheme that resulted in Dan Markel's death.",
+    "cat": "invest",
+    "type": "announcement",
+    "tags": [
+      "Wendi Adelson",
+      "Donna Adelson",
+      "Charlie Adelson",
+      "Harvey Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-06-28",
+    "title": "Luis Rivera Extradited",
+    "text": "Luis Rivera, the driver of the getaway car, was extradited to Leon County to face charges in the murder.",
+    "cat": "legal",
+    "type": "arrest",
+    "tags": [
+      "Luis Rivera"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2016-10-01",
+    "title": "Katherine Magbanua Arrested",
+    "text": "Katherine Magbanua was arrested and charged with first-degree murder for acting as the conduit between Charlie Adelson and the hitmen.",
+    "cat": "legal",
+    "type": "arrest",
+    "tags": [
+      "Katherine Magbanua"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2019-09-23",
+    "title": "First Trial Ends in Split Verdict",
+    "text": "Sigfredo Garcia and Katherine Magbanua were tried together. The jury convicted Garcia but was unable to reach a verdict for Magbanua, resulting in a mistrial for her.",
+    "cat": "court",
+    "type": "trial",
+    "tags": [
+      "Sigfredo Garcia",
+      "Katherine Magbanua"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2019-10-11",
+    "title": "Sigfredo Garcia Convicted",
+    "text": "After 11 hours of deliberation, a jury convicted shooter Sigfredo Garcia of first-degree murder for killing Dan Markel.",
+    "cat": "court",
+    "type": "conviction",
+    "tags": [
+      "Sigfredo Garcia"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2022-04-21",
+    "title": "Charlie Adelson Arrested",
+    "text": "Years after the murder, Charlie Adelson was arrested and charged in connection with orchestrating the murder-for-hire plot against his former brother-in-law.",
+    "cat": "legal",
+    "type": "arrest",
+    "tags": [
+      "Charlie Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2022-05-27",
+    "title": "Katherine Magbanua Convicted",
+    "text": "In her retrial, Katherine Magbanua was found guilty and convicted of first-degree murder, conspiracy, and solicitation for her role in the plot.",
+    "cat": "court",
+    "type": "conviction",
+    "tags": [
+      "Katherine Magbanua"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2023-11-06",
+    "title": "Charlie Adelson Convicted",
+    "text": "A jury found Charlie Adelson guilty of first-degree murder, conspiracy, and solicitation for arranging and financing Dan Markel's murder.",
+    "cat": "court",
+    "type": "conviction",
+    "tags": [
+      "Charlie Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2023-11-07",
+    "title": "Donna and Harvey Book One-Way Flights",
+    "text": "The day after their son's conviction, Donna and Harvey Adelson booked one-way flights to Vietnam with a layover in Dubai, a country with no extradition treaty with the U.S.",
+    "cat": "invest",
+    "type": "travel",
+    "tags": [
+      "Donna Adelson",
+      "Harvey Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2023-11-13",
+    "title": "Donna Adelson Arrested at Airport",
+    "text": "Donna Adelson was arrested by the FBI at Miami International Airport as she and Harvey were at the gate attempting to board their one-way flight out of the country.",
+    "cat": "legal",
+    "type": "arrest",
+    "tags": [
+      "Donna Adelson"
+    ],
+    "src": [
+      {
+        "label": "Source",
+        "href": "https://www.chronoflotimeline.com/timeline/shared/13131/The-Dan-Markel-Case/"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-04",
+    "title": "Donna Adelson Convicted on All Counts",
+    "text": "Guilty of first-degree murder, conspiracy, and solicitation in Dan Markel's killing.",
+    "cat": "court",
+    "type": "conviction",
+    "tags": [
+      "Donna Adelson"
+    ],
+    "src": [
+      {
+        "label": "WCTV",
+        "href": "https://www.wctv.tv/2025/09/04/donna-adelson-guilty-charged-murder-hire-plot/"
+      },
+      {
+        "label": "AP",
+        "href": "https://apnews.com/article/33e4d17fe17325c23b9ba940df675a36"
+      }
+    ]
+  }
+]</script>
+
+<main class="timeline" id="timeline"><div class="line"></div></main>
+
+<script>
+const CATS  = [['red','Crime day'],['invest','Investigation'],['legal','Filings/Arrests'],['court','Trials'],['media','Evidence/Media']];
+
+function loadData(){
+  try{
+    const el=document.getElementById('events-data');
+    return JSON.parse(el.textContent);
+  }catch(e){
+    console.error('Parse error:', e);
+    return [];
+  }
+}
+function coerce(ev){
+  ev.cat = ev.cat || 'media';
+  ev.type = ev.type || '';
+  ev.tags = ev.tags || [];
+  ev.src = ev.src || ev.sources || [];
+  ev.text = ev.text || ev.summary || '';
+  ev.time = ev.time || '';
+  return ev;
+}
+let merged = loadData().map(coerce).filter(e=>e && e.date && e.title);
+merged.sort((a,b)=> new Date(a.date) - new Date(b.date));
+
+const state={q:'',textsOnly:false,commOnly:false};
+
+const wrap=document.getElementById('timeline');
+const qEl=document.getElementById('q');
+qEl.addEventListener('input',()=>{state.q=qEl.value.trim().toLowerCase();paint();});
+document.getElementById('textsOnly').addEventListener('change',e=>{state.textsOnly=e.target.checked;if(state.textsOnly){state.commOnly=false;document.getElementById('commOnly').checked=false;}paint();});
+document.getElementById('commOnly').addEventListener('change',e=>{state.commOnly=e.target.checked;if(state.commOnly){state.textsOnly=false;document.getElementById('textsOnly').checked=false;}paint();});
+document.getElementById('clearBtn').addEventListener('click',()=>{
+  qEl.value=''; state.q='';
+  document.getElementById('textsOnly').checked=false; state.textsOnly=false;
+  document.getElementById('commOnly').checked=false; state.commOnly=false;
+  paint();
+});
+
+function groupByYear(list){const m=new Map();list.forEach(e=>{const y=new Date(e.date).getFullYear();if(!m.has(y))m.set(y,[]);m.get(y).push(e);});return [...m.entries()].sort((a,b)=>a[0]-b[0]);}
+function match(e){
+  if(state.q){const hay=`${e.title} ${e.text||''} ${(e.tags||[]).join(' ')}`.toLowerCase(); if(!hay.includes(state.q)) return false;}
+  if(state.textsOnly && e.type !== 'text') return false;
+  if(state.commOnly && !['text','call'].includes(e.type)) return false;
+  return true;
+}function cardHTML(e){
+  const catLabel=(CATS.find(c=>c[0]===e.cat)||[])[1] || (e.cat||'').toUpperCase();
+  const catPill=`<span class='pill ${e.cat}'>${catLabel}</span>`;
+  const srcs=(e.src||[]).map(s=>`<a href='${s.href}' target='_blank' rel='noopener'>${s.label}</a>`).join('');
+  const badges=(e.tags||[]).map(t=>`<span class='badge'>${t}</span>`).join('');
+  const typeBadge=e.type?`<span class='badge'>type: ${e.type}</span>`:'';
+  const dateObj = new Date(e.date + 'T12:00:00Z');
+  const formattedDate = isNaN(dateObj) ? e.date : dateObj.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+  const timePart = e.time ? ` • ${e.time}` : '';
+  
+  // Check if this is a conviction event that needs a trial detail link
+  let trialLink = '';
+  if (e.type === 'conviction' && e.tags && e.tags.length > 0) {
+    const convictedPerson = e.tags[0];
+    const trialPages = {
+      'Sigfredo Garcia': 'sigfredo-garcia-trial.html',
+      'Katherine Magbanua': 'katherine-magbanua-trial.html',
+      'Charlie Adelson': 'charlie-adelson-trial.html',
+      'Donna Adelson': 'donna-adelson-trial.html'
+    };
+    
+    if (trialPages[convictedPerson]) {
+      trialLink = `<a href='${trialPages[convictedPerson]}' class='trial-link'>View ${convictedPerson} Trial Timeline</a>`;
+    }
+  }
+  
+  return `<div class='card' tabindex='0'>
+    <div class='card-header'>
+      <h3>${e.title}</h3>
+      <button class='expand-btn'>Expand</button>
+    </div>
+    <div class='meta'>${formattedDate}${timePart} • ${catPill}</div>
+    <div class='details'>
+      <div>${e.text||''}</div>
+      <div class='badgelist'>${typeBadge}${badges}</div>
+      <div class='srcs'>${srcs}</div>
+      ${trialLink}
+    </div>
+  </div>`;
+}
+
+function paint(){
+  const data=merged.filter(match);
+  wrap.innerHTML='<div class="line"></div>';
+  if(!data.length){
+    const msg=document.createElement('div');
+    msg.className='empty';
+    msg.innerHTML='<strong>No events match the current filters.</strong><br>Try clearing filters.';
+    wrap.appendChild(msg);
+    return;
+  }
+  const groups=groupByYear(data);
+  for(const [year,items] of groups){
+    const y=document.createElement('div'); y.className='year'; y.textContent=year; wrap.appendChild(y);
+    for(const ev of items){
+      const node=document.createElement('div'); node.className='moment';
+      const dot=document.createElement('div'); dot.className='dot'; node.appendChild(dot);
+      const shell=document.createElement('div'); shell.innerHTML=cardHTML(ev);
+      const card = shell.firstChild;
+      
+      // Handle expand button click
+      const expandBtn = card.querySelector('.expand-btn');
+      expandBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        card.classList.toggle('open');
+        expandBtn.textContent = card.classList.contains('open') ? 'Collapse' : 'Expand';
+      });
+      
+      // Keep card click functionality
+      card.addEventListener('click', (e) => {
+        // Don't toggle if clicking on links
+        if (e.target.tagName === 'A') return;
+        card.classList.toggle('open');
+        expandBtn.textContent = card.classList.contains('open') ? 'Collapse' : 'Expand';
+      });
+      
+      card.addEventListener('keydown', (event) => { 
+        if(event.key === 'Enter') {
+          card.classList.toggle('open'); 
+          expandBtn.textContent = card.classList.contains('open') ? 'Collapse' : 'Expand';
+        }
+      });
+      
+      node.appendChild(card);
+      wrap.appendChild(node);
+    }
+  }
+}
+paint();;
+</script>
+</body>
+</html>
